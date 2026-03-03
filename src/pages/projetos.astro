@@ -1,0 +1,121 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Sidebar from '../components/Sidebar.astro';
+---
+
+<Layout title="Projetos | Daniella Mesquita Bastos">
+  <Sidebar />
+  
+  <main class="lg:ml-64 min-h-screen relative">
+    <!-- PROJETOS SECTION -->
+    <section id="projetos" class="pt-32 lg:pt-40 pb-24 px-6 lg:px-20 relative">
+      <div class="max-w-6xl mx-auto">
+        <div class="mb-16">
+          <div class="inline-flex items-center gap-3 mb-4">
+            <span class="w-12 h-[2px] bg-gradient-brand"></span>
+            <h3 class="font-cursive text-3xl md:text-4xl text-white">Portfólio</h3>
+          </div>
+          <h2 class="text-3xl md:text-5xl font-bold">Meus Projetos</h2>
+          <p class="text-slate-400 mt-4 max-w-2xl text-lg">
+            Uma seleção dos meus trabalhos mais recentes em modelagem 3D, cálculo estrutural e detalhamento BIM.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Projeto 1 -->
+          <article id="projeto-1" class="group relative bg-slate-800/50 rounded-2xl border border-slate-700 overflow-hidden hover:border-brand-base transition-colors duration-300">
+            <div class="aspect-video bg-slate-900 flex items-center justify-center relative overflow-hidden">
+               <!-- Placeholder for 3D/React Canvas -->
+               <div class="text-slate-600 font-medium z-10 flex flex-col items-center">
+                 <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+                 </svg>
+                 Visualização 3D | Projeto 1
+               </div>
+               <div class="absolute inset-0 bg-linear-to-t from-slate-900 to-transparent z-0"></div>
+            </div>
+            <div class="p-8">
+              <h4 class="text-2xl font-bold mb-3 group-hover:text-brand-light transition-colors">Projeto Estrutural 1</h4>
+              <p class="text-slate-400 mb-6">Detalhamento e projeto estrutural em BIM utilizando Revit para edificação de múltiplos pavimentos com foco em otimização de materiais.</p>
+              <button class="text-brand-light font-medium inline-flex items-center gap-2 hover:gap-3 transition-all">
+                Ver Detalhes 
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Projeto 2 -->
+          <article id="projeto-2" class="group relative bg-slate-800/50 rounded-2xl border border-slate-700 overflow-hidden hover:border-brand-base transition-colors duration-300">
+            <div class="aspect-video bg-slate-900 flex items-center justify-center relative overflow-hidden">
+               <div class="text-slate-600 font-medium z-10 flex flex-col items-center">
+                 <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+                 </svg>
+                 Visualização 3D | Projeto 2
+               </div>
+               <div class="absolute inset-0 bg-linear-to-t from-slate-900 to-transparent z-0"></div>
+            </div>
+            <div class="p-8">
+              <h4 class="text-2xl font-bold mb-3 group-hover:text-brand-light transition-colors">Infraestrutura CAESB</h4>
+              <p class="text-slate-400 mb-6">Dimensionamento de poços de visita e adequações estruturais para reformas de elevatórias de esgoto.</p>
+              <button class="text-brand-light font-medium inline-flex items-center gap-2 hover:gap-3 transition-all">
+                Ver Detalhes 
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Projeto 3 -->
+          <article id="projeto-3" class="group relative bg-slate-800/50 rounded-2xl border border-slate-700 overflow-hidden hover:border-brand-base transition-colors duration-300">
+            <div class="aspect-video bg-slate-900 flex items-center justify-center relative overflow-hidden">
+               <div class="text-slate-600 font-medium z-10 flex flex-col items-center">
+                 <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+                 </svg>
+                 Visualização 3D | Projeto 3
+               </div>
+               <div class="absolute inset-0 bg-linear-to-t from-slate-900 to-transparent z-0"></div>
+            </div>
+            <div class="p-8">
+              <h4 class="text-2xl font-bold mb-3 group-hover:text-brand-light transition-colors">Obras de Arte Especiais</h4>
+              <p class="text-slate-400 mb-6">Assistência em desenvolvimento de modelagem e detalhamento de viadutos e pontes na Simemp, assegurando as diretrizes normativas.</p>
+              <button class="text-brand-light font-medium inline-flex items-center gap-2 hover:gap-3 transition-all">
+                Ver Detalhes 
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Projeto 4 -->
+          <article id="projeto-4" class="group relative bg-slate-800/50 rounded-2xl border border-slate-700 overflow-hidden hover:border-brand-base transition-colors duration-300">
+            <div class="aspect-video bg-slate-900 flex items-center justify-center relative overflow-hidden">
+               <div class="text-slate-600 font-medium z-10 flex flex-col items-center">
+                 <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+                 </svg>
+                 Visualização 3D | Projeto 4
+               </div>
+               <div class="absolute inset-0 bg-linear-to-t from-slate-900 to-transparent z-0"></div>
+            </div>
+            <div class="p-8">
+              <h4 class="text-2xl font-bold mb-3 group-hover:text-brand-light transition-colors">Controle e Planejamento</h4>
+              <p class="text-slate-400 mb-6">Estudo de caso e atividades de controle de obra realizadas na construtora Emplavi, promovendo a integração entre projeto e execução.</p>
+              <button class="text-brand-light font-medium inline-flex items-center gap-2 hover:gap-3 transition-all">
+                Ver Detalhes 
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+</Layout>

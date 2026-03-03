@@ -1,0 +1,132 @@
+---
+// src/components/Sidebar.astro
+const navItems = [
+  { name: 'Home', href: '#home' },
+  { name: 'Sobre', href: '#sobre' },
+  { name: 'Contato', href: '#contato' },
+];
+
+const projectItems = [
+  { name: 'Projeto 1', href: '/projetos#projeto-1' },
+  { name: 'Projeto 2', href: '/projetos#projeto-2' },
+  { name: 'Projeto 3', href: '/projetos#projeto-3' },
+  { name: 'Projeto 4', href: '/projetos#projeto-4' },
+];
+---
+
+<!-- Taller Horizontal Header -->
+<header class="fixed top-0 left-0 w-full h-24 lg:h-32 bg-gradient-header backdrop-blur-md border-b border-brand-dark/30 z-50 transition-all duration-300 flex items-center px-6 lg:px-10">
+  
+  <!-- Athena Symbol Space (Left) -->
+  <div class="flex-1 flex justify-start z-10 pl-2 lg:pl-6">
+    <div class="w-20 h-20 lg:w-28 lg:h-28 flex items-center justify-center shrink-0" title="Símbolo da Engenharia (Atena)">
+      <img src="/eng_symbol.png" alt="Símbolo de Atena" class="w-full h-full object-contain" />
+    </div>
+  </div>
+  
+  <!-- Logo Centered -->
+  <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-center w-full max-w-[80%] flex justify-center">
+    <div class="shrink-0 flex flex-col items-center">
+      <h1 class="font-elegant text-6xl lg:text-7xl text-white drop-shadow-md pb-1">
+        Daniella Mesquita Bastos
+      </h1>
+      <p class="text-[13px] text-slate-400 uppercase tracking-widest hidden md:block">Engenheira Projetista</p>
+    </div>
+  </div>
+  
+  <!-- Mobile Hamburger -->
+  <div class="w-full flex justify-end lg:hidden relative z-10">
+    <button id="mobile-menu-btn" class="text-slate-300 hover:text-white p-2 focus:outline-none" aria-label="Abrir Menu">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </div>
+</header>
+
+<!-- Vertical Left Nav Bar (Desktop: Fixed under Header, Mobile: Dropdown underneath) -->
+<nav id="sidebar-nav" class="hidden lg:flex fixed top-24 lg:top-32 left-0 w-full lg:w-64 h-[calc(100vh-6rem)] lg:h-[calc(100vh-8rem)] bg-slate-900/95 lg:bg-slate-800/80 backdrop-blur-md border-b lg:border-b-0 lg:border-r border-slate-700 z-40 flex-col py-8 px-6 lg:overflow-y-auto transition-all duration-300">
+  <ul class="flex flex-col gap-4">
+    <li>
+      <a href="/" class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-slate-700/50 transition-colors text-slate-300 hover:text-white font-medium text-lg">
+        Home
+      </a>
+    </li>
+    <li>
+      <a href="/sobre" class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-slate-700/50 transition-colors text-slate-300 hover:text-white font-medium text-lg">
+        Sobre
+      </a>
+    </li>
+    
+    <!-- Accordion Projetos -->
+    <li class="relative">
+      <button id="projetos-btn" class="w-full flex items-center justify-between px-4 py-3 rounded-xl hover:bg-slate-700/50 transition-colors text-slate-300 hover:text-white font-medium text-lg focus:outline-none">
+        <span>Projetos</span>
+        <svg id="projetos-icon" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+      </button>
+      <ul id="projetos-dropdown" class="hidden flex-col gap-2 mt-2 pl-4 pr-2 overflow-hidden transition-all">
+        {projectItems.map((item) => (
+          <li>
+             <a href={item.href} class="nav-link block px-4 py-2 rounded-lg text-base text-slate-400 hover:text-white hover:bg-slate-700/30 transition-colors">
+               {item.name}
+             </a>
+          </li>
+        ))}
+      </ul>
+    </li>
+    
+    <li>
+      <a href="/contato" class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-slate-700/50 transition-colors text-slate-300 hover:text-white font-medium text-lg">
+        Contato
+      </a>
+    </li>
+  </ul>
+
+  <div class="mt-auto pt-8 border-t border-slate-700/50 flex flex-col items-center">
+      <p class="text-xs text-slate-500 text-center">
+          &copy; {new Date().getFullYear()} Daniella M. Bastos
+      </p>
+  </div>
+</nav>
+
+<script>
+  const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+  const sidebarNav = document.getElementById('sidebar-nav');
+  const projetosBtn = document.getElementById('projetos-btn');
+  const projetosDropdown = document.getElementById('projetos-dropdown');
+  const projetosIcon = document.getElementById('projetos-icon');
+  const navLinks = document.querySelectorAll('.nav-link');
+
+  // Toggle nav menu on smaller screens
+  mobileMenuBtn?.addEventListener('click', () => {
+    sidebarNav?.classList.toggle('hidden');
+    sidebarNav?.classList.toggle('flex');
+  });
+
+  // Toggle projects accordion
+  projetosBtn?.addEventListener('click', () => {
+    // If it's hidden, show it
+    if (projetosDropdown?.classList.contains('hidden')) {
+      projetosDropdown.classList.remove('hidden');
+      projetosDropdown.classList.add('flex');
+    } else {
+      projetosDropdown?.classList.add('hidden');
+      projetosDropdown?.classList.remove('flex');
+    }
+    projetosIcon?.classList.toggle('rotate-180');
+  });
+
+  // Close nav on mobile when a link is clicked
+  navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      setTimeout(() => {
+          if (window.innerWidth < 1024) { 
+            sidebarNav?.classList.add('hidden');
+            sidebarNav?.classList.remove('flex');
+          }
+      }, 150);
+    });
+  });
+</script>

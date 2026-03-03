@@ -1,0 +1,48 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Sidebar from '../components/Sidebar.astro';
+---
+
+<Layout title="Sobre | Daniella Mesquita Bastos">
+  <Sidebar />
+  
+  <main class="lg:ml-64 min-h-screen relative">
+    <!-- SOBRE SECTION -->
+    <section id="sobre" class="min-h-screen flex items-center bg-slate-800/30 relative px-6 lg:px-20 pt-32 lg:pt-40 pb-24">
+      <div class="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div class="space-y-8">
+          <div class="inline-flex items-center gap-3">
+            <span class="w-12 h-[2px] bg-gradient-brand"></span>
+            <h3 class="font-cursive text-3xl md:text-4xl text-white">Minha Trajetória</h3>
+          </div>
+          
+          <h2 class="text-3xl md:text-5xl font-bold">Sobre Mim</h2>
+          
+          <div class="space-y-4 text-slate-300 text-lg leading-relaxed">
+            <p>
+              Engenheira Civil formada pela <strong class="text-white font-semibold">Universidade Católica de Brasília (2019–2023)</strong>, onde participou do PET Civil como monitora em disciplinas de Estruturas.
+            </p>
+            <p>
+              Na <strong class="text-white font-semibold">CAESB</strong>, trabalhou com projetos em BIM, incluindo dimensionamento de poços de visita e reformas de elevatórias. Atuou na <strong class="text-white font-semibold">Emplavi</strong> com controle de obras e foi assistente de engenharia na <strong class="text-white font-semibold">Simemp</strong>, com foco em projetos de OAE's.
+            </p>
+            <p class="text-white font-medium border-l-4 border-brand-base pl-4 italic">
+              Atualmente atuo no mercado profissional prestando serviços de projetos estruturais.
+            </p>
+          </div>
+        </div>
+        
+        <div class="relative group">
+          <div class="absolute -inset-4 bg-gradient-brand rounded-2xl opacity-20 group-hover:opacity-30 blur-lg transition duration-500"></div>
+          <div class="relative aspect-4/5 w-full max-w-md mx-auto bg-slate-800 rounded-2xl border border-slate-700 overflow-hidden flex items-center justify-center">
+            <div class="text-center p-8">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 mx-auto text-slate-600 mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <p class="text-slate-500 font-medium">Espaço reservado para<br/>Foto Profissional</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</Layout>

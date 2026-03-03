@@ -1,0 +1,48 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Sidebar from '../components/Sidebar.astro';
+---
+
+<Layout title="Daniella Mesquita Bastos | Engenheira Projetista">
+  <Sidebar />
+  
+  <main class="lg:ml-64 min-h-screen relative">
+    
+    <!-- HOME SECTION -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden px-6 lg:px-16 pt-32 lg:pt-40 pb-10">
+      <!-- Decorative background glow -->
+      <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-brand-base/20 rounded-full blur-[120px] -z-10 pointer-events-none"></div>
+      <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-brand-light/20 rounded-full blur-[120px] -z-10 pointer-events-none"></div>
+      
+      <div class="max-w-4xl z-10 w-full relative">
+
+        
+        <h2 class="text-4xl md:text-5xl lg:text-7xl font-bold leading-tight mb-6">
+          Transformando Visões em 
+          Estruturas Sólidas
+        </h2>
+        
+        <p class="text-lg md:text-xl text-slate-400 mb-10 max-w-2xl leading-relaxed">
+          Especialista em Projetos Estruturais em BIM, Cálculo Estrutural e Modelagem 3D utilizando Revit. Entregando excelência e inovação em cada etapa da engenharia.
+        </p>
+        
+        <div class="flex flex-wrap gap-4">
+          <a href="/projetos" class="px-8 py-4 rounded-xl bg-gradient-brand text-white font-semibold text-lg hover:shadow-lg hover:shadow-(--color-brand-base)/30 transition-all duration-300 transform hover:-translate-y-1">
+            Ver Projetos
+          </a>
+          <a href="/contato" class="px-8 py-4 rounded-xl bg-slate-800 border border-slate-700 text-white font-semibold text-lg hover:bg-slate-700 transition-all duration-300">
+            Entrar em Contato
+          </a>
+        </div>
+
+        <div class="mt-16 flex flex-wrap items-center gap-6 text-slate-500 font-medium text-sm md:text-base">
+          <span class="flex items-center gap-2"><div class="w-2 h-2 rounded-full bg-brand-light"></div> Projetos Estruturais em BIM</span>
+          <span class="flex items-center gap-2"><div class="w-2 h-2 rounded-full bg-brand-light"></div> Revit</span>
+          <span class="flex items-center gap-2"><div class="w-2 h-2 rounded-full bg-brand-light"></div> Cálculo Estrutural</span>
+          <span class="flex items-center gap-2"><div class="w-2 h-2 rounded-full bg-brand-light"></div> Modelagem 3D</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</Layout>
