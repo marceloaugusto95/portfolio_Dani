@@ -27,5 +27,37 @@ const { title } = Astro.props;
 	</head>
 	<body class="bg-slate-900 text-white font-sans antialiased overflow-x-hidden">
 		<slot />
+
+		<script>
+			// Script handle the interactive zoom effect on sections
+			const sections = document.querySelectorAll('.interactive-bg-section');
+
+			sections.forEach(section => {
+				const bgImage = section.querySelector('.interactive-bg') as HTMLElement;
+				
+				if(!bgImage) return;
+
+				section.addEventListener('mousemove', ((e: MouseEvent) => {
+					const rect = section.getBoundingClientRect();
+					
+					// Calculate mouse position relative to the section (0 to 1)
+					const x = (e.clientX - rect.left) / rect.width;
+					const y = (e.clientY - rect.top) / rect.height;
+
+					// Calculate the translation amount relative to the center
+					// Tweak the multiplier (20) to increase/decrease the strength of the parallax effect
+					const moveX = (x - 0.5) * -20;
+					const moveY = (y - 0.5) * -20;
+
+					// Apply scale (zoom) and translation (movement following cursor)
+					bgImage.style.transform = `scale(1.05) translate(${moveX}px, ${moveY}px)`;
+				}) as EventListener);
+
+				section.addEventListener('mouseleave', () => {
+					 // Reset transform smoothly when mouse leaves
+					 bgImage.style.transform = `scale(1) translate(0px, 0px)`;
+				});
+			});
+		</script>
 	</body>
 </html>
