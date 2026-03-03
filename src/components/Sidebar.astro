@@ -48,19 +48,19 @@ const projectItems = [
 <nav id="sidebar-nav" class="hidden lg:flex fixed top-24 lg:top-32 left-0 w-full lg:w-64 h-[calc(100vh-6rem)] lg:h-[calc(100vh-8rem)] bg-slate-900/95 lg:bg-slate-800/80 backdrop-blur-md border-b lg:border-b-0 lg:border-r border-slate-700 z-40 flex-col py-8 px-6 lg:overflow-y-auto transition-all duration-300">
   <ul class="flex flex-col gap-4">
     <li>
-      <a href="/" class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-slate-700/50 transition-colors text-slate-300 hover:text-white font-medium text-lg">
+      <a href="/" class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl border border-slate-700/60 hover:border-brand-light hover:bg-slate-700/30 transition-all duration-300 text-slate-300 hover:text-white font-medium text-lg shadow-sm hover:shadow-brand-light/20">
         Home
       </a>
     </li>
     <li>
-      <a href="/sobre" class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-slate-700/50 transition-colors text-slate-300 hover:text-white font-medium text-lg">
+      <a href="/sobre" class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl border border-slate-700/60 hover:border-brand-light hover:bg-slate-700/30 transition-all duration-300 text-slate-300 hover:text-white font-medium text-lg shadow-sm hover:shadow-brand-light/20">
         Sobre
       </a>
     </li>
     
     <!-- Accordion Projetos -->
     <li class="relative">
-      <button id="projetos-btn" class="w-full flex items-center justify-between px-4 py-3 rounded-xl hover:bg-slate-700/50 transition-colors text-slate-300 hover:text-white font-medium text-lg focus:outline-none">
+      <button id="projetos-btn" class="w-full flex items-center justify-between px-4 py-3 rounded-xl border border-slate-700/60 hover:border-brand-light hover:bg-slate-700/30 transition-all duration-300 text-slate-300 hover:text-white font-medium text-lg focus:outline-none shadow-sm hover:shadow-brand-light/20">
         <span>Projetos</span>
         <svg id="projetos-icon" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
@@ -69,7 +69,7 @@ const projectItems = [
       <ul id="projetos-dropdown" class="hidden flex-col gap-2 mt-2 pl-4 pr-2 overflow-hidden transition-all">
         {projectItems.map((item) => (
           <li>
-             <a href={item.href} class="nav-link block px-4 py-2 rounded-lg text-base text-slate-400 hover:text-white hover:bg-slate-700/30 transition-colors">
+             <a href={item.href} class="nav-link block px-4 py-2 rounded-lg border border-slate-700/40 hover:border-brand-light/70 text-base text-slate-400 hover:text-white hover:bg-slate-700/30 transition-all duration-300">
                {item.name}
              </a>
           </li>
@@ -78,7 +78,7 @@ const projectItems = [
     </li>
     
     <li>
-      <a href="/contato" class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-slate-700/50 transition-colors text-slate-300 hover:text-white font-medium text-lg">
+      <a href="/contato" class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl border border-slate-700/60 hover:border-brand-light hover:bg-slate-700/30 transition-all duration-300 text-slate-300 hover:text-white font-medium text-lg shadow-sm hover:shadow-brand-light/20">
         Contato
       </a>
     </li>
