@@ -1,46 +1,47 @@
-# Astro Starter Kit: Basics
+# Portfólio Daniella Bastos - Engenheira Projetista
 
-```sh
-npm create astro@latest -- --template basics
-```
+Bem-vindo(a) ao repositório do portfólio profissional da **Daniella Mesquita
+Bastos**, Engenheira Projetista especializada em projetos estruturais em BIM e
+modelagem 3D.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+A interface busca transmitir não apenas profissionalismo na área de engenharia
+através de elementos elegantes e simétricos (símbolos da profissão, cores
+sólidas), mas também incorporar leveza, modernidade e performance no decorrer
+das páginas e das interações.
 
-## 🚀 Project Structure
+---
 
-Inside of your Astro project, you'll see the following folders and files:
+## 💻 Tech Stack & Stacks Utilizadas
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
+Este projeto foi construído focando em alta performance e escalabilidade, por
+isso as seguintes tecnologias foram escolhidas:
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+- **[Astro.js](https://astro.build/)**: Framework focado em performance (ilhas
+  de interatividade), perfeito para sites estáticos e rápidos. O conteúdo é em
+  sua grande essência HTML estático super veloz com "Javascript" focado apenas
+  nos componentes necessários.
+- **[Tailwind CSS](https://tailwindcss.com/)**: Framework utilitário CSS para
+  permitir uma estilização flexível, padronizada e 100% responsiva das telas –
+  mantendo uma consistência visual (Dark Mode, cores próprias como _Brand
+  Base/Light/Dark_) sem arquivos CSS inflados.
+- **HTML + JavaScript Semântico/Vanilla**: Scripts utilitários puramente enxutos
+  que ajudam na responsividade, menu mobile e efeitos elegantes em certos fundos
+  das páginas.
 
-## 🧞 Commands
+## 📁 Estrutura da Página
 
-All commands are run from the root of the project, from a terminal:
+O Portfólio é estruturado no padrão SSR/SSG do Astro com diferentes áreas:
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+- **`Home (index.astro)`**: Aterrissagem (Hero Section) com introdução direta
+  focada no escopo ("Do Escopo à Execução") e habilidades vitais da
+  profissional.
+- **`Sobre (/sobre)`**: Timeline profissional e acadêmica com foco em
+  competências como dimensionamento, Revit e experiências pregressas.
+- **`Contato (/contato)`**: Um grid limpo, com botões interativos, de dados
+  profissionais para WhatsApp, Email, Instagram e LinkedIn.
+- **`Projetos (/projetos)`**: Centralização de todos os "casos de sucesso" e
+  representações dos projetos concluídos, em breve contendo detalhes técnicos de
+  cada.
+- **`Layouts & Componentes`**: Layout padronizado para englobar os componentes
+  reutilizáveis, mais especificamente a SideBar elegante, que em telas largas
+  atua em paralelo com o cabeçalho, permitindo navegação ininterrupta.
