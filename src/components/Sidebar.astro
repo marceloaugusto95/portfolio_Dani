@@ -15,39 +15,44 @@ const projectItems = [
 ---
 
 <!-- Taller Horizontal Header -->
-<header class="fixed top-0 left-0 w-full h-24 lg:h-32 bg-gradient-header backdrop-blur-md border-b border-brand-dark/30 z-50 transition-all duration-300 flex items-center px-4 lg:px-10 justify-between">
+<header class="fixed top-0 left-0 w-full h-24 lg:h-32 bg-gradient-header backdrop-blur-md border-b border-brand-dark/30 z-50 transition-all duration-300 flex items-center px-2 lg:px-10 justify-between">
   
-  <!-- Athena Symbol Space (Left) -->
-  <div class="flex-none justify-start z-10 w-16 sm:w-20 lg:w-28 pl-1 lg:pl-6">
-    <div class="w-16 h-16 sm:w-20 sm:h-20 lg:w-28 lg:h-28 flex items-center justify-center shrink-0" title="Símbolo da Engenharia (Atena)">
+  <!-- Left Side (Mobile Hamburger & Desktop Icon) -->
+  <div class="flex-none flex justify-start items-center z-10 pl-1 lg:pl-6 w-auto min-w-16 sm:min-w-20 lg:w-28 gap-4">
+    <!-- Mobile Hamburger -->
+    <button id="mobile-menu-btn" class="text-slate-300 hover:text-white p-1 sm:p-2 focus:outline-none lg:hidden shrink-0 mr-auto" aria-label="Abrir Menu">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 sm:w-8 sm:h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+    
+    <!-- Athena Symbol (Desktop Left) -->
+    <div class="w-20 h-20 items-center justify-center shrink-0 hidden lg:flex" title="Símbolo da Engenharia (Atena)">
       <img src="/eng_symbol.png" alt="Símbolo de Atena" class="w-full h-full object-contain" />
     </div>
   </div>
   
   <!-- Logo Centered -->
-  <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-center w-full max-w-[65%] sm:max-w-[60%] lg:max-w-[70%] flex justify-center z-20">
-    <div class="shrink-0 flex flex-col items-center">
-      <h1 class="font-elegant text-4xl sm:text-5xl lg:text-7xl text-white drop-shadow-md pb-1 pt-1 sm:pt-2 w-full leading-tight">
+  <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-center w-full max-w-[65%] sm:max-w-[60%] lg:max-w-[70%] flex justify-center z-20 pointer-events-none">
+    <div class="shrink-0 flex flex-col items-center pointer-events-auto">
+      <h1 class="font-elegant text-4xl sm:text-5xl lg:text-7xl text-gradient-metallic-light drop-shadow-md pb-1 pt-1 sm:pt-2 w-full leading-tight">
         Daniella <span class="hidden sm:inline">Mesquita Bastos</span><span class="sm:hidden">M. Bastos</span>
       </h1>
-      <p class="text-[9px] sm:text-[11px] lg:text-[13px] text-slate-200 uppercase tracking-widest drop-shadow-sm mt-1 sm:mt-0">Engenheira Projetista</p>
+      <p class="text-[9px] sm:text-[11px] lg:text-[13px] text-gradient-metallic-light uppercase tracking-widest font-bold drop-shadow-sm mt-1 sm:mt-0 flex items-center gap-2">
+        <span class="w-4 sm:w-8 lg:w-12 h-px bg-gradient-metallic"></span>
+        Engenheira Projetista
+        <span class="w-4 sm:w-8 lg:w-12 h-px bg-gradient-metallic-reverse"></span>
+      </p>
     </div>
   </div>
   
-  <!-- Right Side (Symbol & Mobile Hamburger) -->
-  <div class="flex-none flex justify-end items-center z-10 pr-1 lg:pr-6 gap-1 sm:gap-4 w-auto min-w-16 sm:min-w-20 lg:w-28">
-    
-    <!-- Second Symbol (Right) -->
-    <div class="w-12 h-12 sm:w-16 sm:h-16 lg:w-28 lg:h-28 items-center justify-center shrink-0 hidden sm:flex" title="Símbolo da Engenharia">
-      <img src="/eng_symbol_2.png" alt="Símbolo de Engenharia Secundário" class="w-full h-full object-contain" />
+  <!-- Right Side (Athena for Mobile / eng_symbol_2 for Desktop) -->
+  <div class="flex-none flex justify-end items-center z-10 pr-0 lg:pr-6 w-16 sm:w-20 lg:w-28">
+    <!-- Mobile/Tablet: eng_symbol.png | Desktop: eng_symbol_2.png -->
+    <div class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 flex items-center justify-center shrink-0" title="Símbolo da Engenharia">
+      <img src="/eng_symbol.png" alt="Símbolo de Engenharia" class="w-full h-full object-contain lg:hidden" />
+      <img src="/eng_symbol_2.png" alt="Símbolo de Engenharia Secundário" class="w-full h-full object-contain hidden lg:block" />
     </div>
-
-    <!-- Mobile Hamburger -->
-    <button id="mobile-menu-btn" class="text-slate-300 hover:text-white p-1 sm:p-2 focus:outline-none lg:hidden shrink-0 ml-auto" aria-label="Abrir Menu">
-      <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 sm:w-8 sm:h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-      </svg>
-    </button>
   </div>
 </header>
 
